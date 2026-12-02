@@ -1,0 +1,5 @@
+borough_name,total_ridership,ridership_per_route,ridership_per_stop,ridership_per_transfer
+Manhattan,9710839,809237,88280,18392
+Brooklyn,5579483,507226,66422,21134
+Queens,3036820,759205,126534,126534
+Bronx,810832,405416,81083,50677

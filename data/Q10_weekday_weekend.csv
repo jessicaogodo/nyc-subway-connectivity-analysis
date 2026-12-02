@@ -1,0 +1,5 @@
+borough_name,weekday_ridership,weekend_ridership,weekday_days,weekend_days,avg_daily_weekday_ridership,avg_daily_weekend_ridership
+Manhattan,7603808,2107031,10,4,760380.80,526757.75
+Brooklyn,4313297,1266186,10,4,431329.70,316546.50
+Queens,2461442,575378,10,4,246144.20,143844.50
+Bronx,655585,155247,10,4,65558.50,38811.75
