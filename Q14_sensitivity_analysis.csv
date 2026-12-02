@@ -1,0 +1,5 @@
+borough_name,original_index,index_without_hub,adjusted_demand_supply_ratio
+Queens,0.3805,0.1990,15260402.01
+Manhattan,1.0000,1.0000,9710839.00
+Bronx,0.2839,0.0960,8449100.09
+Brooklyn,0.7500,0.7268,7677131.09
